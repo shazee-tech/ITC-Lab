@@ -92,4 +92,5 @@ button:active {
 
 #toggle:checked ~ .close {
     display: none;
+    
 }
